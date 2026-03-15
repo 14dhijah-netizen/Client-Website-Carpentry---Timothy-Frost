@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us | Tim Frost Carpentry Ltd — Telford</title>
+  <meta name="description" content="Get a free carpentry quote from Tim Frost Carpentry Ltd in Telford. Call +44 7535 217468 or fill in our contact form. Fitted kitchens, roofing carpentry, doors & frames." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://www.timfrostcarpentry.co.uk/contact.html" />
+
+  <!-- Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ContactPage",
+    "name": "Contact Tim Frost Carpentry Ltd",
+    "description": "Get a free quote for carpentry services in Telford.",
+    "url": "https://www.timfrostcarpentry.co.uk/contact.html",
+    "mainEntity": {
+      "@type": ["LocalBusiness", "HomeAndConstructionBusiness"],
+      "name": "Tim Frost Carpentry Ltd",
+      "telephone": "+447535217468",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "13 Hartshill, Oakengates",
+        "addressLocality": "Telford",
+        "addressRegion": "Shropshire",
+        "postalCode": "TF2 6AN",
+        "addressCountry": "GB"
+      }
+    }
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="nav-wrap" id="navbar">
+    <nav class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <span class="logo-main">Tim Frost</span>
+        <span class="logo-sub">Carpentry Ltd</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#services">Services</a></li>
+        <li><a href="index.html#gallery">Gallery</a></li>
+        <li><a href="index.html#testimonials">Reviews</a></li>
+        <li><a href="contact.html" class="nav-cta active">Free Quote</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- CONTACT HERO -->
+  <section class="page-hero">
+    <div class="page-hero-content">
+      <p class="section-label">Get In Touch</p>
+      <h1 class="section-title">Free <em>Quote &amp; Enquiries</em></h1>
+      <p>Tell us about your project and we'll get back to you within 24 hours.</p>
+    </div>
+  </section>
+
+  <!-- CONTACT MAIN -->
+  <section class="contact-section section">
+    <div class="container contact-grid">
+
+      <!-- FORM -->
+      <div class="contact-form-wrap">
+        <h2>Send Us a Message</h2>
+        <p class="form-sub">Fill in the form below and we'll be in touch with a free, no-obligation quote.</p>
+        <div id="formMessage" class="form-message" role="alert" aria-live="polite"></div>
+        <div id="contactForm" class="contact-form">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="firstName">First Name *</label>
+              <input type="text" id="firstName" name="firstName" placeholder="John" required />
+            </div>
+            <div class="form-group">
+              <label for="lastName">Last Name *</label>
+              <input type="text" id="lastName" name="lastName" placeholder="Smith" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address *</label>
+            <input type="email" id="email" name="email" placeholder="john@example.com" required />
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone" placeholder="+44 7700 900000" />
+          </div>
+          <div class="form-group">
+            <label for="service">Service Required</label>
+            <select id="service" name="service">
+              <option value="">— Select a service —</option>
+              <option value="fitted-kitchen">Fitted Kitchen</option>
+              <option value="roofing-carpentry">Roofing Carpentry</option>
+              <option value="doors-frames">Doors &amp; Frames</option>
+              <option value="other">Other / Not Sure</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Tell Us About Your Project *</label>
+            <textarea id="message" name="message" rows="5" placeholder="Please describe what you need — location, approximate size, any specific requirements…" required></textarea>
+          </div>
+          <button type="button" class="btn btn-primary btn-full" id="submitBtn" onclick="handleSubmit()">Send Enquiry</button>
+        </div>
+      </div>
+
+      <!-- CONTACT INFO -->
+      <div class="contact-info">
+        <div class="contact-info-card">
+          <h3>Contact Details</h3>
+          <div class="contact-detail">
+            <div class="contact-detail-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81 19.79 19.79 0 01.03 1.18 2 2 0 012 .01h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 14.92z"/></svg>
+            </div>
+            <div>
+              <span class="contact-detail-label">Phone</span>
+              <a href="tel:+447535217468" class="contact-detail-value">+44 7535 217468</a>
+            </div>
+          </div>
+          <div class="contact-detail">
+            <div class="contact-detail-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div>
+              <span class="contact-detail-label">Based In</span>
+              <span class="contact-detail-value">Telford, Shropshire</span>
+            </div>
+          </div>
+          <div class="contact-detail">
+            <div class="contact-detail-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            </div>
+            <div>
+              <span class="contact-detail-label">Working Hours</span>
+              <span class="contact-detail-value">Mon–Fri: 7:30am – 5:30pm<br/>Sat: 8:00am – 1:00pm</span>
+            </div>
+          </div>
+        </div>
+        <div class="coverage-card">
+          <h4>Areas We Cover</h4>
+          <div class="coverage-tags">
+            <span>Telford</span>
+            <span>Shrewsbury</span>
+            <span>Shifnal</span>
+            <span>Newport</span>
+            <span>Bridgnorth</span>
+            <span>Oakengates</span>
+            <span>Wellington</span>
+            <span>Ironbridge</span>
+          </div>
+          <p class="coverage-note">Not on the list? <a href="tel:+447535217468">Give us a call</a> — we may still be able to help.</p>
+        </div>
+        <!-- MAP EMBED -->
+        <div class="map-wrap">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2421.5!2d-2.4427!3d52.6978!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNTLCsDQxJzUyLjEiTiAywrAyNic0My43Ilc!5e0!3m2!1sen!2suk!4v1000000000"
+            width="100%"
+            height="220"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Tim Frost Carpentry Ltd location in Telford"
+          ></iframe>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <span class="logo-main">Tim Frost</span>
+        <span class="logo-sub">Carpentry Ltd</span>
+        <p>Quality carpentry services across Telford &amp; Shropshire. Registered in England &amp; Wales. Company No. 11569648.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="index.html#services">Fitted Kitchens</a></li>
+          <li><a href="index.html#services">Roofing Carpentry</a></li>
+          <li><a href="index.html#services">Doors &amp; Frames</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+447535217468">+44 7535 217468</a></li>
+          <li>Telford, Shropshire</li>
+          <li><a href="contact.html">Get a Free Quote</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html#about">About Us</a></li>
+          <li><a href="index.html#gallery">Our Work</a></li>
+          <li><a href="index.html#testimonials">Reviews</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© <span id="year"></span> Tim Frost Carpentry Ltd. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
